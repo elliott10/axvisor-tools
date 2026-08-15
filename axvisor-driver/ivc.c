@@ -15,7 +15,7 @@ u64 publisher_channel_key = 0xdeadbeef;
 /// Shared memory base physical address.
 u64 publisher_shm_base = 0;
 /// Shared memory size in bytes.
-u64 publisher_shm_size = 0;
+u64 publisher_shm_size = 4096;
 
 u64 subscriber_channel_id = 0;
 u64 subscriber_channel_key = 0;
